@@ -7,7 +7,8 @@ Isi lengkap proyek ada di zip yang sama (struktur folder di bagian 4).
 - Nama: **SID Huwongo**, ID `id.huwongo.sid`, APK `SID-Huwongo.apk`, zip `SID-Huwongo-LENGKAP.zip`.
 - APK dibuild otomatis setiap push ke main/master (sudah ada sejak v1.14.0, tetap dipertahankan).
 - `tambahKonfigurasi()` kini mengganti `apk_nama` lama `SID-Bongo-Nol.apk` di sheet Config.
-- `exec_url` di config.json MASIH link Bongo Nol dan repo terakhir LandApp-BongoNol: konfirmasi ke pengguna apakah Huwongo memakai server/repo sendiri.
+- `exec_url` Huwongo (sudah dipasang di config.json): https://script.google.com/macros/s/AKfycbzyRgaBWGnLSBuueb9GN5x6p1U0_kD42HkMtLARM7Y5p6ETA61rANs3-W0fLqTGw0MQVQ/exec
+- Repo GitHub untuk Huwongo belum dikonfirmasi (terakhir tercatat LandApp-BongoNol).
 - Belum diuji di HP.
 
 ## 0b. PERUBAHAN 26 Des 2026 (v1.14.0) - berlaku di atas isi lama di bawah
